@@ -1,3 +1,135 @@
-<html>
-<h1>Hi</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charles Desiderio — What I'm up to</title>
+<style>
+  :root {
+    --ink: #23211d;
+    --muted: #6f6a61;
+    --faint: #a8a29a;
+    --bg: #faf9f6;
+    --card: #ffffff;
+    --line: #e7e2d9;
+    --blue: #4a6fa5;
+    --green: #5a7d5a;
+    --peach: #b0703c;
+    --purple: #7a5fa0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #e8e4dc;
+      --muted: #a39c8f;
+      --faint: #6f6a61;
+      --bg: #171512;
+      --card: #201d19;
+      --line: #35302a;
+      --blue: #8fb0d8;
+      --green: #93b893;
+      --peach: #d29a6a;
+      --purple: #b39ddb;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  main { max-width: 660px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { margin-bottom: 8px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+  .intro { font-size: 18px; margin: 0 0 32px; }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    margin: 36px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+  }
+  h2 .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; }
+  .dot-blue { background: var(--blue); }
+  .dot-green { background: var(--green); }
+  .dot-peach { background: var(--peach); }
+  .dot-purple { background: var(--purple); }
+  ul { margin: 0; padding: 0; list-style: none; }
+  li { margin: 0 0 14px; }
+  li strong { font-weight: 650; }
+  .feed li { display: flex; gap: 14px; margin-bottom: 12px; }
+  .feed time {
+    flex: 0 0 92px;
+    color: var(--muted);
+    font-size: 14px;
+    padding-top: 2px;
+    font-variant-numeric: tabular-nums;
+  }
+  .feed p { margin: 0; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: var(--faint);
+    font-size: 14px;
+  }
+  a { color: var(--blue); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>What I'm up to</h1>
+    <p class="updated">Charles Desiderio &middot; Last updated November 30, 2026</p>
+  </header>
+
+  <p class="intro">A running note on what I'm learning, building, and playing — updated as things change.</p>
+
+  <h2>Recently</h2>
+  <ul class="feed">
+    <li><time>Nov 28, 2026</time><p>First HSK mock exam: Level 5, 83%. The reading passages need a clearer "new passage" marker — now fixed.</p></li>
+    <li><time>Nov 28, 2026</time><p>Skated at the Williamson County Park courts. Perfect weather, and the yoga is paying off.</p></li>
+    <li><time>Nov 25, 2026</time><p>Settled on the dowel method for the DIY floating shelves over the piano — no brackets, just dowels and studs.</p></li>
+    <li><time>Nov 22, 2026</time><p>Started Adriene's 30 Days of Yoga, one session each morning at 6am.</p></li>
+    <li><time>Nov 20, 2026</time><p>Transcribed two dizi pieces from video scores: 《荒》 and 《权御天下》.</p></li>
+    <li><time>Nov 17, 2026</time><p>Started watching every Star Trek episode and movie, tracking progress as I go.</p></li>
+  </ul>
+
+  <h2><span class="dot dot-blue"></span>Learning</h2>
+  <ul>
+    <li><strong>Chinese.</strong> Around HSK level 5, practicing daily in my HSK Practice app — mostly levels 5 and 6, where the gaps are. Mock exams are new: levels 4, 5, 6, and 7–9.</li>
+    <li><strong>Saxophone.</strong> Alto, working through the Complete Intermediate Saxophone Course (Karin Kroch) — sheet music and classical pieces, a little practice every evening.</li>
+    <li><strong>Dizi.</strong> Playing bamboo flute in F, C, and bass A. Working on slow southern-style pieces (江南丝竹) and a graded exam book.</li>
+    <li><strong>Yoga.</strong> 30 Days of Yoga with Adriene, for balance and control on skates. Curious about Tai Chi next, possibly after the 30 days.</li>
+  </ul>
+
+  <h2><span class="dot dot-green"></span>Skating</h2>
+  <ul>
+    <li>Learning inline skating in north Austin. My usual spot is the basketball courts at Williamson County Park — quiet, and my son comes along to shoot hoops.</li>
+    <li>Plow stops are solid; working on general steadiness and turning. Not skating with groups just yet.</li>
+  </ul>
+
+  <h2><span class="dot dot-peach"></span>Home</h2>
+  <ul>
+    <li><strong>Piano wall.</strong> Three carved wooden panels from Goodwill, to paint and hang over the side table, plus DIY walnut floating shelves over the piano.</li>
+    <li><strong>Back porch.</strong> Planning freestanding trellis planters with climbing vines, for a bit of privacy without blocking the morning sun.</li>
+    <li><strong>Yard.</strong> Leveling and new sod for a patchy corner, and a crepe myrtle for the back fence.</li>
+  </ul>
+
+  <h2><span class="dot dot-purple"></span>Games</h2>
+  <ul>
+    <li>Mainly playing The Division 2. Keeping an eye on the Steam Winter Sale in December.</li>
+    <li>Watching every episode of every Star Trek series, plus the movies — starting fresh, tracking each one.</li>
+  </ul>
+
+  <footer>
+    Updated by hand, with a little help from Donut.
+  </footer>
+</main>
+</body>
 </html>
